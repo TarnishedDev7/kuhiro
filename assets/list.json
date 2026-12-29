@@ -1,0 +1,703 @@
+{
+ "textures": [
+  {
+   "name": "body_elder",
+   "file": "tex/body_elder.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 42,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"old_asian_male\", MakeHuman system assets \"short04\", MakeHuman system assets \"eyebrow006\", rehmanpolanski_moustache_viking by RehmanPolanski, toigo_fisherman_sweater by MargaretToigo, rehmanpolanski_viking_pants by RehmanPolanski, MakeHuman system assets \"male_casualsuit05\", toigo_ankle_boots_male by MargaretToigo, Poly Haven \"rough_linen\", Poly Haven \"poly_wool_herringbone\", Poly Haven \"hessian_380\", Poly Haven \"brown_leather\""
+  },
+  {
+   "name": "body_farmer",
+   "file": "tex/body_farmer.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 39,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"old_asian_male\", MakeHuman system assets \"short04\", MakeHuman system assets \"eyebrow006\", MakeHuman system assets \"male_casualsuit05\", toigo_fisherman_sweater by MargaretToigo, toigo_ankle_boots_male by MargaretToigo, Poly Haven \"caban\", Poly Haven \"poly_wool_herringbone\", Poly Haven \"rough_linen\", Poly Haven \"brown_leather\""
+  },
+  {
+   "name": "body_fur",
+   "file": "tex/body_fur.png",
+   "w": 512,
+   "h": 256,
+   "kb": 54,
+   "source": "MakeHuman system assets \"short02\""
+  },
+  {
+   "name": "body_granny",
+   "file": "tex/body_granny.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 38,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"old_asian_female\", MakeHuman system assets \"eyebrow006\", toigo_fisherman_sweater by MargaretToigo, toigo_long_full_skirt by MargaretToigo, mindfront_kimono by Mindfront, toigo_ankle_boots_female by MargaretToigo, Poly Haven \"knitted_fleece\", Poly Haven \"caban\", Poly Haven \"hessian_380\", Poly Haven \"rough_linen\", Poly Haven \"brown_leather\", Poly Haven \"poly_wool_herringbone\""
+  },
+  {
+   "name": "body_guts",
+   "file": "tex/body_guts.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 41,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"middleage_asian_male\", MakeHuman system assets \"short02\", MakeHuman system assets \"eyebrow010\", culturalibre_faun_beard by culturalibre, rehmanpolanski_viking_pants by RehmanPolanski, Poly Haven \"poly_wool_herringbone\", Poly Haven \"rough_linen\", Poly Haven \"caban\""
+  },
+  {
+   "name": "body_monk",
+   "file": "tex/body_monk.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 38,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"middleage_asian_male\", MakeHuman system assets \"eyebrow006\", toigo_fisherman_sweater by MargaretToigo, toigo_long_full_skirt by MargaretToigo, mindfront_kimono by Mindfront, toigo_ankle_boots_male by MargaretToigo, Poly Haven \"rough_linen\", Poly Haven \"caban\", Poly Haven \"knitted_fleece\", Poly Haven \"brown_leather\", Poly Haven \"poly_wool_herringbone\""
+  },
+  {
+   "name": "body_old",
+   "file": "tex/body_old.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 49,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"old_asian_male\", MakeHuman system assets \"short02\""
+  },
+  {
+   "name": "body_porter",
+   "file": "tex/body_porter.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 39,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"middleage_asian_male\", MakeHuman system assets \"short04\", MakeHuman system assets \"short02\", MakeHuman system assets \"eyebrow010\", rehmanpolanski_moustache_viking by RehmanPolanski, toigo_fisherman_sweater by MargaretToigo, cortu_cargo_pants by Cortu, toigo_ankle_boots_male by MargaretToigo, Poly Haven \"rough_linen\", Poly Haven \"caban\", Poly Haven \"brown_leather\", Poly Haven \"hessian_380\", Poly Haven \"poly_wool_herringbone\""
+  },
+  {
+   "name": "body_porter_turned",
+   "file": "tex/body_porter_turned.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 43,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"old_asian_male\", MakeHuman system assets \"short02\", MakeHuman system assets \"eyebrow010\", toigo_fisherman_sweater by MargaretToigo, cortu_cargo_pants by Cortu, Poly Haven \"rough_linen\", Poly Haven \"caban\", Poly Haven \"hessian_380\""
+  },
+  {
+   "name": "body_porter_turning",
+   "file": "tex/body_porter_turning.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 39,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"middleage_asian_male\", MakeHuman system assets \"short04\", MakeHuman system assets \"short02\", MakeHuman system assets \"eyebrow010\", rehmanpolanski_moustache_viking by RehmanPolanski, toigo_fisherman_sweater by MargaretToigo, cortu_cargo_pants by Cortu, toigo_ankle_boots_male by MargaretToigo, Poly Haven \"rough_linen\", Poly Haven \"caban\", Poly Haven \"brown_leather\", Poly Haven \"hessian_380\", Poly Haven \"poly_wool_herringbone\""
+  },
+  {
+   "name": "body_woman",
+   "file": "tex/body_woman.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 39,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"middleage_asian_female\", MakeHuman system assets \"short04\", MakeHuman system assets \"short02\", MakeHuman system assets \"eyebrow006\", toigo_fisherman_sweater by MargaretToigo, mindfront_kimono by Mindfront, toigo_ankle_boots_female by MargaretToigo, Poly Haven \"rough_linen\", Poly Haven \"caban\", Poly Haven \"brown_leather\", Poly Haven \"ribbed_corduroy\", Poly Haven \"poly_wool_herringbone\""
+  },
+  {
+   "name": "body_woman_turned",
+   "file": "tex/body_woman_turned.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 45,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"old_asian_male\", MakeHuman system assets \"short02\", MakeHuman system assets \"eyebrow010\", mindfront_kimono by Mindfront, toigo_fisherman_sweater by MargaretToigo, Poly Haven \"caban\", Poly Haven \"ribbed_corduroy\", Poly Haven \"rough_linen\""
+  },
+  {
+   "name": "body_woman_turning",
+   "file": "tex/body_woman_turning.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 40,
+   "source": "MakeHuman base mesh, rig and shape targets, MakeHuman system assets \"low-poly eyes, brown_eye\", MakeHuman system assets \"middleage_asian_female\", MakeHuman system assets \"short04\", MakeHuman system assets \"short02\", MakeHuman system assets \"eyebrow006\", toigo_fisherman_sweater by MargaretToigo, mindfront_kimono by Mindfront, toigo_ankle_boots_female by MargaretToigo, Poly Haven \"rough_linen\", Poly Haven \"caban\", Poly Haven \"brown_leather\", Poly Haven \"ribbed_corduroy\", Poly Haven \"poly_wool_herringbone\""
+  },
+  {
+   "name": "fx_bits",
+   "file": "tex/fx_bits.png",
+   "w": 512,
+   "h": 512,
+   "kb": 63,
+   "source": "Poly Haven \"rock_06\", Poly Haven \"raw_wooden_floor_01\", Poly Haven \"snow_03\", Poly Haven \"brown_mud_dry\", Poly Haven \"pine_bark\""
+  },
+  {
+   "name": "fx_fire",
+   "file": "tex/fx_fire.jpg",
+   "w": 1024,
+   "h": 1664,
+   "kb": 235,
+   "source": "made for this game"
+  },
+  {
+   "name": "fx_kit",
+   "file": "tex/fx_kit.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 51,
+   "source": "Poly Haven \"pine_bark\", Poly Haven \"hessian_230\", Poly Haven \"snow_floor\", Poly Haven \"raw_wooden_floor_01\""
+  },
+  {
+   "name": "fx_prints",
+   "file": "tex/fx_prints.jpg",
+   "w": 1024,
+   "h": 512,
+   "kb": 93,
+   "source": "Poly Haven \"snow_02\" (scanned relief), Poly Haven \"snow_03\" (scanned relief), Poly Haven \"brown_mud_03\" (scanned relief)"
+  },
+  {
+   "name": "ground_earth",
+   "file": "tex/ground_earth.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 42,
+   "source": "Poly Haven \"rocky_trail_02\""
+  },
+  {
+   "name": "ground_field",
+   "file": "tex/ground_field.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 60,
+   "source": "Poly Haven \"dry_mud_field_001\""
+  },
+  {
+   "name": "ground_grass",
+   "file": "tex/ground_grass.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 74,
+   "source": "Poly Haven \"withered_grass\""
+  },
+  {
+   "name": "ground_gravel",
+   "file": "tex/ground_gravel.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 64,
+   "source": "Poly Haven \"river_small_rocks\""
+  },
+  {
+   "name": "ground_heath",
+   "file": "tex/ground_heath.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 45,
+   "source": "Poly Haven \"sparse_grass\""
+  },
+  {
+   "name": "ground_paving",
+   "file": "tex/ground_paving.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 46,
+   "source": "Poly Haven \"grey_stone_path\""
+  },
+  {
+   "name": "ground_rock",
+   "file": "tex/ground_rock.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 50,
+   "source": "Poly Haven \"rock_face_03\""
+  },
+  {
+   "name": "ground_snow",
+   "file": "tex/ground_snow.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 18,
+   "source": "Poly Haven \"snow_02\""
+  },
+  {
+   "name": "ground_trail",
+   "file": "tex/ground_trail.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 67,
+   "source": "Poly Haven \"rocky_trail\""
+  },
+  {
+   "name": "paint_ceiling",
+   "file": "tex/paint_ceiling.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 61,
+   "source": "made for this game"
+  },
+  {
+   "name": "paint_cloth",
+   "file": "tex/paint_cloth.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 86,
+   "source": "made for this game"
+  },
+  {
+   "name": "paint_mani",
+   "file": "tex/paint_mani.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 76,
+   "source": "made for this game"
+  },
+  {
+   "name": "paint_mural",
+   "file": "tex/paint_mural.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 69,
+   "source": "made for this game"
+  },
+  {
+   "name": "paint_weeds",
+   "file": "tex/paint_weeds.png",
+   "w": 64,
+   "h": 64,
+   "kb": 0,
+   "source": "made for this game"
+  },
+  {
+   "name": "plant_far",
+   "file": "tex/plant_far.jpg",
+   "w": 1024,
+   "h": 512,
+   "kb": 37,
+   "source": "made for this game"
+  },
+  {
+   "name": "plant_far_a",
+   "file": "tex/plant_far_a.png",
+   "w": 1024,
+   "h": 512,
+   "kb": 55,
+   "source": "made for this game"
+  },
+  {
+   "name": "plant_low",
+   "file": "tex/plant_low.jpg",
+   "w": 1024,
+   "h": 512,
+   "kb": 62,
+   "source": "made for this game"
+  },
+  {
+   "name": "plant_low_a",
+   "file": "tex/plant_low_a.png",
+   "w": 1024,
+   "h": 512,
+   "kb": 63,
+   "source": "made for this game"
+  },
+  {
+   "name": "prop_kit",
+   "file": "tex/prop_kit.jpg",
+   "w": 2048,
+   "h": 1792,
+   "kb": 584,
+   "source": "Poly Haven \"worn_planks\", Poly Haven \"rough_wood\", Poly Haven \"dark_wooden_planks\", Poly Haven \"hessian_230\", Poly Haven \"weathered_pvc_tank\", Poly Haven \"rusty_metal_04\", Poly Haven \"brown_mud_dry\", Poly Haven \"rock_boulder_dry\", Poly Haven \"burned_ground_01\", ambientCG \"Bark014\", ambientCG \"TreeEnd002\", ambientCG \"Wicker011A\", ambientCG \"Fabric062\", ambientCG \"Fabric030\", ambientCG \"Fabric045\", ambientCG \"Fabric053\", ambientCG \"Fabric063\", ambientCG \"Carpet016\", ambientCG \"Metal024\", ambientCG \"Metal026\", ambientCG \"Leather033A\", ambientCG \"Rope001\", ambientCG \"Paper003\", ambientCG \"Cardboard004\", Poly Haven \"brass_pot_01\", Poly Haven \"brass_pot_02\", Poly Haven \"metal_jerrycan\", Poly Haven \"metal_jug\", Poly Haven \"wooden_bucket_01\", Poly Haven \"wooden_crate_01\", Poly Haven \"painted_wooden_cabinet\", Poly Haven \"barrel_stove\", Poly Haven \"rusted_spade_01\", Poly Haven \"picke_dirty_01\", Poly Haven \"rubber_boots\", Poly Haven \"medical_box\", Poly Haven \"vintage_suitcase\", Poly Haven \"plastic_monobloc_chair_01\", Poly Haven \"Lantern_01\", Poly Haven \"football\", Poly Haven \"alarm_clock_01\", Poly Haven \"cassette_player\", Poly Haven \"handsaw_wood\", Poly Haven \"vintage_crutches_01\", Poly Haven \"wooden_bowl_02\", Poly Haven \"sweet_potato\", Poly Haven \"tea_set_01\", Poly Haven \"can_rusted\", Poly Haven \"oil_tin\", Poly Haven \"binder_notebook\", Poly Haven \"thatch_roof_angled\""
+  },
+  {
+   "name": "prop_lantern",
+   "file": "tex/prop_lantern.jpg",
+   "w": 256,
+   "h": 256,
+   "kb": 20,
+   "source": "Poly Haven \"rusty_metal_04\""
+  },
+  {
+   "name": "rock_grain",
+   "file": "tex/rock_grain.jpg",
+   "w": 256,
+   "h": 256,
+   "kb": 26,
+   "source": "made for this game"
+  },
+  {
+   "name": "rock_set",
+   "file": "tex/rock_set.jpg",
+   "w": 1024,
+   "h": 1024,
+   "kb": 163,
+   "source": "made for this game"
+  },
+  {
+   "name": "roof_blue",
+   "file": "tex/roof_blue.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 68,
+   "source": "ambientCG \"CorrugatedSteel007B\""
+  },
+  {
+   "name": "roof_rust",
+   "file": "tex/roof_rust.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 64,
+   "source": "ambientCG \"CorrugatedSteel007C\""
+  },
+  {
+   "name": "roof_shake",
+   "file": "tex/roof_shake.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 71,
+   "source": "ambientCG \"WoodSiding012\""
+  },
+  {
+   "name": "roof_slate",
+   "file": "tex/roof_slate.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 76,
+   "source": "made for this game"
+  },
+  {
+   "name": "roof_tin",
+   "file": "tex/roof_tin.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 35,
+   "source": "ambientCG \"CorrugatedSteel005\", ambientCG \"CorrugatedSteel007C\", Poly Haven \"rusty_metal_02\""
+  },
+  {
+   "name": "tree_bark",
+   "file": "tex/tree_bark.jpg",
+   "w": 256,
+   "h": 256,
+   "kb": 12,
+   "source": "ambientCG \"Bark009\""
+  },
+  {
+   "name": "tree_dead",
+   "file": "tex/tree_dead.jpg",
+   "w": 1024,
+   "h": 1024,
+   "kb": 127,
+   "source": "made for this game"
+  },
+  {
+   "name": "tree_dead_a",
+   "file": "tex/tree_dead_a.png",
+   "w": 1024,
+   "h": 1024,
+   "kb": 120,
+   "source": "made for this game"
+  },
+  {
+   "name": "tree_green",
+   "file": "tex/tree_green.jpg",
+   "w": 1024,
+   "h": 1024,
+   "kb": 126,
+   "source": "made for this game"
+  },
+  {
+   "name": "tree_green_a",
+   "file": "tex/tree_green_a.png",
+   "w": 1024,
+   "h": 1024,
+   "kb": 135,
+   "source": "made for this game"
+  },
+  {
+   "name": "tree_pale",
+   "file": "tex/tree_pale.jpg",
+   "w": 1024,
+   "h": 1024,
+   "kb": 81,
+   "source": "made for this game"
+  },
+  {
+   "name": "tree_pale_a",
+   "file": "tex/tree_pale_a.png",
+   "w": 1024,
+   "h": 1024,
+   "kb": 75,
+   "source": "made for this game"
+  },
+  {
+   "name": "tree_wood",
+   "file": "tex/tree_wood.jpg",
+   "w": 1024,
+   "h": 1024,
+   "kb": 106,
+   "source": "made for this game"
+  },
+  {
+   "name": "tree_wood_a",
+   "file": "tex/tree_wood_a.png",
+   "w": 1024,
+   "h": 1024,
+   "kb": 124,
+   "source": "made for this game"
+  },
+  {
+   "name": "ui_paper",
+   "file": "tex/ui_paper.jpg",
+   "w": 768,
+   "h": 1024,
+   "kb": 35,
+   "source": "made for this game"
+  },
+  {
+   "name": "ui_peak",
+   "file": "tex/ui_peak.jpg",
+   "w": 1280,
+   "h": 720,
+   "kb": 13,
+   "source": "made for this game"
+  },
+  {
+   "name": "ui_slate",
+   "file": "tex/ui_slate.jpg",
+   "w": 1024,
+   "h": 1024,
+   "kb": 82,
+   "source": "made for this game"
+  },
+  {
+   "name": "ui_street",
+   "file": "tex/ui_street.jpg",
+   "w": 1280,
+   "h": 720,
+   "kb": 9,
+   "source": "made for this game"
+  },
+  {
+   "name": "ui_wool",
+   "file": "tex/ui_wool.jpg",
+   "w": 768,
+   "h": 768,
+   "kb": 39,
+   "source": "made for this game"
+  },
+  {
+   "name": "w_autobow",
+   "file": "tex/w_autobow.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 77,
+   "source": "made for this game"
+  },
+  {
+   "name": "w_axe",
+   "file": "tex/w_axe.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 77,
+   "source": "made for this game"
+  },
+  {
+   "name": "w_bow",
+   "file": "tex/w_bow.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 84,
+   "source": "made for this game"
+  },
+  {
+   "name": "w_camp",
+   "file": "tex/w_camp.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 75,
+   "source": "made for this game"
+  },
+  {
+   "name": "w_crossbow",
+   "file": "tex/w_crossbow.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 75,
+   "source": "made for this game"
+  },
+  {
+   "name": "w_khukri",
+   "file": "tex/w_khukri.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 46,
+   "source": "made for this game"
+  },
+  {
+   "name": "w_props",
+   "file": "tex/w_props.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 63,
+   "source": "made for this game"
+  },
+  {
+   "name": "w_sheath",
+   "file": "tex/w_sheath.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 45,
+   "source": "made for this game"
+  },
+  {
+   "name": "wall_block",
+   "file": "tex/wall_block.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 82,
+   "source": "Poly Haven \"castle_wall_varriation\""
+  },
+  {
+   "name": "wall_block_w",
+   "file": "tex/wall_block_w.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 88,
+   "source": "Poly Haven \"castle_wall_varriation\", Poly Haven \"white_rough_plaster\", Poly Haven \"worn_mossy_plasterwall\""
+  },
+  {
+   "name": "wall_dry",
+   "file": "tex/wall_dry.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 82,
+   "source": "Poly Haven \"rabdentse_ruins_wall\""
+  },
+  {
+   "name": "wall_dry_w",
+   "file": "tex/wall_dry_w.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 86,
+   "source": "Poly Haven \"rabdentse_ruins_wall\", Poly Haven \"white_rough_plaster\", Poly Haven \"worn_mossy_plasterwall\""
+  },
+  {
+   "name": "wall_earth",
+   "file": "tex/wall_earth.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 86,
+   "source": "Poly Haven \"brown_mud\", Poly Haven \"rocky_trail\""
+  },
+  {
+   "name": "wall_mud",
+   "file": "tex/wall_mud.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 69,
+   "source": "Poly Haven \"rough_plaster_03\", Poly Haven \"clay_plaster\""
+  },
+  {
+   "name": "wall_rock",
+   "file": "tex/wall_rock.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 68,
+   "source": "Poly Haven \"rock_boulder_dry\", Poly Haven \"rock_08\""
+  },
+  {
+   "name": "wall_rubble",
+   "file": "tex/wall_rubble.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 76,
+   "source": "Poly Haven \"broken_wall\""
+  },
+  {
+   "name": "wall_rubble_w",
+   "file": "tex/wall_rubble_w.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 86,
+   "source": "Poly Haven \"broken_wall\", Poly Haven \"white_rough_plaster\", Poly Haven \"worn_mossy_plasterwall\""
+  },
+  {
+   "name": "wall_slab",
+   "file": "tex/wall_slab.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 76,
+   "source": "Poly Haven \"rock_surface\", Poly Haven \"mossy_rock\""
+  },
+  {
+   "name": "wood_beam",
+   "file": "tex/wood_beam.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 61,
+   "source": "Poly Haven \"rough_wood\""
+  },
+  {
+   "name": "wood_dark",
+   "file": "tex/wood_dark.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 30,
+   "source": "Poly Haven \"dark_wooden_planks\""
+  },
+  {
+   "name": "wood_ends",
+   "file": "tex/wood_ends.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 92,
+   "source": "made for this game"
+  },
+  {
+   "name": "wood_log",
+   "file": "tex/wood_log.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 92,
+   "source": "ambientCG \"Bark012\""
+  },
+  {
+   "name": "wood_plank",
+   "file": "tex/wood_plank.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 51,
+   "source": "Poly Haven \"wood_planks_grey\""
+  },
+  {
+   "name": "wood_trim",
+   "file": "tex/wood_trim.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 61,
+   "source": "made for this game"
+  },
+  {
+   "name": "wood_win_a",
+   "file": "tex/wood_win_a.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 30,
+   "source": "made for this game"
+  },
+  {
+   "name": "wood_win_b",
+   "file": "tex/wood_win_b.jpg",
+   "w": 512,
+   "h": 512,
+   "kb": 30,
+   "source": "made for this game"
+  }
+ ],
+ "models": [
+  {
+   "name": "fx_kit",
+   "group": "Props",
+   "source": "Poly Haven \"pine_bark\", Poly Haven \"hessian_230\", Poly Haven \"snow_floor\", Poly Haven \"raw_wooden_floor_01\""
+  },
+  {
+   "name": "plant_kit",
+   "group": "Props",
+   "source": "made for this game"
+  },
+  {
+   "name": "prop_kit",
+   "group": "Props",
+   "source": "Poly Haven \"worn_planks\", Poly Haven \"rough_wood\", Poly Haven \"dark_wooden_planks\", Poly Haven \"hessian_230\", Poly Haven \"weathered_pvc_tank\", Poly Haven \"rusty_metal_04\", Poly Haven \"brown_mud_dry\", Poly Haven \"rock_boulder_dry\", Poly Haven \"burned_ground_01\", ambientCG \"Bark014\", ambientCG \"TreeEnd002\", ambientCG \"Wicker011A\", ambientCG \"Fabric062\", ambientCG \"Fabric030\", ambientCG \"Fabric045\", ambientCG \"Fabric053\", ambientCG \"Fabric063\", ambientCG \"Carpet016\", ambientCG \"Metal024\", ambientCG \"Metal026\", ambientCG \"Leather033A\", ambientCG \"Rope001\", ambientCG \"Paper003\", ambientCG \"Cardboard004\", Poly Haven \"brass_pot_01\", Poly Haven \"brass_pot_02\", Poly Haven \"metal_jerrycan\", Poly Haven \"metal_jug\", Poly Haven \"wooden_bucket_01\", Poly Haven \"wooden_crate_01\", Poly Haven \"painted_wooden_cabinet\", Poly Haven \"barrel_stove\", Poly Haven \"rusted_spade_01\", Poly Haven \"picke_dirty_01\", Poly Haven \"rubber_boots\", Poly Haven \"medical_box\", Poly Haven \"vintage_suitcase\", Poly Haven \"plastic_monobloc_chair_01\", Poly Haven \"Lantern_01\", Poly Haven \"football\", Poly Haven \"alarm_clock_01\", Poly Haven \"cassette_player\", Poly Haven \"handsaw_wood\", Poly Haven \"vintage_crutches_01\", Poly Haven \"wooden_bowl_02\", Poly Haven \"sweet_potato\", Poly Haven \"tea_set_01\", Poly Haven \"can_rusted\", Poly Haven \"oil_tin\", Poly Haven \"binder_notebook\", Poly Haven \"thatch_roof_angled\""
+  },
+  {
+   "name": "rock_kit",
+   "group": "Rocks",
+   "source": "made for this game"
+  },
+  {
+   "name": "tree_kit",
+   "group": "Trees",
+   "source": "made for this game"
+  }
+ ]
+}

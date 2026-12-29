@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kuhiro</title>
+<meta name="claude:search" content="Kuhiro is a survival horror game played in the browser, set in a foggy village in the Khumbu valley of Nepal. A man who is half yeti looks for the last people hiding there and fights those who have turned. Climb the stone steps out of the fog to see the high Himalaya.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Old+Standard+TT:ital@0;1&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="./css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="ui"></div>
+<div id="load" role="status">
+  <div class="load-text">
+    <p class="load-title"></p>
+    <p id="load-line">Loading the mountains</p>
+    <div class="rule"><i id="load-bar"></i></div>
+  </div>
+</div>
+<script>
+// Plain script: it has to speak even when the modules cannot run.
+(function () {
+  var line = document.getElementById('load-line'), bar = document.getElementById('load-bar'), failed = false;
+  if (location.protocol === 'file:') { line.textContent = 'The game cannot run from a file opened this way. Close this page and double-click play.bat in the game folder.'; bar.parentNode.hidden = true; return; }
+  addEventListener('game:load', function (e) { if (failed) return; if (e.detail.text) line.textContent = e.detail.text; bar.style.transform = 'scaleX(' + e.detail.k + ')'; });
+  addEventListener('game:error', function (e) { failed = true; bar.parentNode.hidden = true; line.textContent = 'The game could not start. ' + (e.detail && e.detail.message || '') + ' Try loading the page again.'; });
+})();
+</script>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
